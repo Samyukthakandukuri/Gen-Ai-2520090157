@@ -1,0 +1,10 @@
+Prompt: Hi
+Response: Hi there! How can I help you today?
+--------------------------------------------------
+Prompt: Explain Generative AI in 3 simple points.
+Response: Here is Generative AI explained in 3 simple points:
+
+1. **It creates new content:** Unlike traditional AI that just analyzes data or recognizes patterns, Generative AI creates brand-new things—like text, images, music, and code—based on what it has learned.
+2. **It learns from examples:** It is trained on massive amounts of existing human work (books, art, websites) to understand how things are put together, allowing it to mimic those styles and generate original outputs.
+3. **It works through conversation:** You interact with it using everyday human language (prompts), telling it what you want—like "write a poem about space" or "draw a cat in a spacesuit"—and it delivers results in seconds.
+--------------------------------------------------
